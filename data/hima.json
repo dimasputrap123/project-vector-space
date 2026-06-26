@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hmsi",
+    "name": "HIMA SISTEM INFORMASI (HMSI)",
+    "description": "Fokus pada manajemen data, UI/UX, dan bisnis IT.",
+    "full_profile": "Himpunan Mahasiswa Sistem Informasi merupakan organisasi kemahasiswaan yang mewadahi mahasiswa jurusan Sistem Informasi. HMSI berfokus pada pengembangan kompetensi di bidang manajemen sistem informasi, analisis basis data, perancangan antarmuka pengguna, dan integrasi teknologi informasi dalam proses bisnis organisasi.",
+    "visi_misi": "Menjadi organisasi kemahasiswaan yang unggul dalam pengembangan kompetensi sistem informasi dan menjadi jembatan antara mahasiswa dengan industri teknologi. Misi HMSI adalah menyelenggarakan pelatihan dan workshop di bidang manajemen basis data, desain UI/UX, pengembangan sistem enterprise, dan analisis proses bisnis berbasis teknologi informasi.",
+    "program_kerja": "Pelatihan desain UI/UX menggunakan Figma dan Adobe XD, seminar manajemen basis data dengan SQL dan MongoDB, workshop sistem informasi akuntansi, pelatihan business intelligence dan visualisasi data menggunakan Tableau, studi banding ke perusahaan teknologi, kompetisi desain antarmuka aplikasi."
+  },
+  {
+    "id": "hmti",
+    "name": "HIMA TEKNIK INFORMATIKA (HMTI)",
+    "description": "Fokus pada pemrograman, jaringan komputer, dan software engineering.",
+    "full_profile": "Himpunan Mahasiswa Teknik Informatika adalah organisasi yang menaungi mahasiswa jurusan Teknik Informatika. HMTI berfokus pada pengembangan keahlian teknis di bidang rekayasa perangkat lunak, pemrograman komputer, kecerdasan buatan, keamanan siber, dan infrastruktur jaringan komputer.",
+    "visi_misi": "Menjadi organisasi yang mencetak mahasiswa Teknik Informatika yang kompeten dalam pengembangan perangkat lunak dan infrastruktur teknologi. Misi HMTI adalah memfasilitasi pembelajaran mendalam tentang algoritma pemrograman, struktur data, pengembangan aplikasi mobile dan web, serta keamanan jaringan melalui kegiatan praktikum dan proyek kolaboratif.",
+    "program_kerja": "Workshop pemrograman Python dan JavaScript lanjutan, pelatihan pengembangan aplikasi mobile dengan Flutter, bootcamp keamanan siber dan ethical hacking, seminar Internet of Things dan embedded system, hackathon pengembangan aplikasi inovatif, pelatihan DevOps dan cloud computing dengan AWS, kompetisi competitive programming ICPC."
+  },
+  {
+    "id": "hmm",
+    "name": "HIMA MANAJEMEN (HMM)",
+    "description": "Fokus pada kewirausahaan, kepemimpinan, dan strategi bisnis.",
+    "full_profile": "Himpunan Mahasiswa Manajemen merupakan wadah organisasi bagi mahasiswa jurusan Manajemen. HMM berfokus pada pengembangan jiwa kepemimpinan, keterampilan manajerial, strategi pemasaran, manajemen sumber daya manusia, dan kewirausahaan untuk mencetak lulusan yang siap memimpin organisasi dan menciptakan lapangan kerja.",
+    "visi_misi": "Menjadi organisasi kemahasiswaan yang membentuk pemimpin masa depan yang inovatif dan berintegritas. Misi HMM adalah mengembangkan soft skill kepemimpinan, melatih kemampuan negosiasi dan komunikasi bisnis, menumbuhkan semangat kewirausahaan melalui inkubasi bisnis mahasiswa, serta membangun jaringan dengan pelaku industri dan UMKM.",
+    "program_kerja": "Seminar leadership dan manajemen organisasi, pelatihan business plan dan pitch deck untuk startup, inkubasi bisnis mahasiswa, kuliah tamu bersama CEO dan praktisi bisnis, kompetisi proposal bisnis tingkat nasional, pelatihan manajemen pemasaran digital dan social media marketing, program mentoring karier bersama alumni."
+  },
+  {
+    "id": "himakom",
+    "name": "HIMA ILMU KOMUNIKASI (HIMAKOM)",
+    "description": "Fokus pada public speaking, media, dan hubungan masyarakat.",
+    "full_profile": "Himpunan Mahasiswa Ilmu Komunikasi adalah organisasi kemahasiswaan yang mewadahi mahasiswa jurusan Ilmu Komunikasi. HIMAKOM berfokus pada pengembangan keterampilan komunikasi massa, produksi konten media, hubungan masyarakat, periklanan, jurnalisme digital, dan penyiaran untuk membentuk komunikator profesional yang kritis dan kreatif.",
+    "visi_misi": "Menjadi organisasi yang melahirkan komunikator andal yang mampu berkontribusi dalam industri media dan komunikasi. Misi HIMAKOM adalah mengasah kemampuan public speaking dan retorika, melatih teknik produksi media audio visual, memfasilitasi praktik jurnalistik dan penulisan berita, serta membangun kesadaran akan etika komunikasi di era digital.",
+    "program_kerja": "Pelatihan public speaking dan teknik presentasi profesional, workshop produksi konten video dan podcast, pelatihan jurnalistik investigasi dan penulisan feature, seminar manajemen hubungan masyarakat dan krisis komunikasi, festival film pendek mahasiswa, pelatihan fotografi jurnalistik, program magang di stasiun televisi dan agensi PR."
+  },
+  {
+    "id": "himaka",
+    "name": "HIMA AKUNTANSI (HIMAKA)",
+    "description": "Fokus pada akuntansi keuangan, perpajakan, dan audit.",
+    "full_profile": "Himpunan Mahasiswa Akuntansi adalah organisasi yang menaungi mahasiswa jurusan Akuntansi. HIMAKA berfokus pada pengembangan kompetensi di bidang akuntansi keuangan, auditing, perpajakan, akuntansi manajemen, dan pelaporan keuangan sesuai standar yang berlaku untuk mencetak akuntan profesional yang teliti dan beretika.",
+    "visi_misi": "Menjadi organisasi yang menghasilkan mahasiswa Akuntansi yang profesional, berintegritas, dan mampu bersaing di era ekonomi digital. Misi HIMAKA adalah memperdalam pemahaman standar akuntansi keuangan, melatih keterampilan audit dan pemeriksaan laporan keuangan, serta meningkatkan kesadaran akan kepatuhan perpajakan dan tata kelola keuangan yang baik.",
+    "program_kerja": "Pelatihan software akuntansi Accurate dan MYOB, seminar perpajakan dan pelaporan SPT tahunan, workshop audit laporan keuangan dan fraud detection, kuliah tamu bersama akuntan publik dan konsultan pajak, kompetisi accounting olympiad, pelatihan Microsoft Excel advanced untuk analisis keuangan, program bimbingan sertifikasi akuntansi."
+  },
+  {
+    "id": "hmd",
+    "name": "HIMA DESAIN (HMD)",
+    "description": "Fokus pada desain grafis, ilustrasi, dan multimedia kreatif.",
+    "full_profile": "Himpunan Mahasiswa Desain merupakan wadah bagi mahasiswa jurusan Desain Komunikasi Visual dan Desain Produk. HMD berfokus pada pengembangan kreativitas dan keterampilan teknis di bidang desain grafis, ilustrasi digital, animasi, branding, tipografi, dan desain multimedia interaktif.",
+    "visi_misi": "Menjadi organisasi yang melahirkan desainer kreatif yang inovatif dan mampu menjawab kebutuhan industri kreatif. Misi HMD adalah mengembangkan bakat artistik mahasiswa, memfasilitasi eksplorasi berbagai medium desain dari cetak hingga digital, serta membangun portofolio profesional melalui proyek kolaboratif dan pameran karya.",
+    "program_kerja": "Workshop desain grafis dengan Adobe Illustrator dan Photoshop, pelatihan ilustrasi digital menggunakan Procreate, seminar branding dan identitas visual, pameran karya desain mahasiswa, pelatihan motion graphic dan animasi 2D, kolaborasi proyek desain dengan UMKM lokal, festival seni dan desain tahunan."
+  },
+  {
+    "id": "hmtl",
+    "name": "HIMA TEKNIK ELEKTRO (HMTL)",
+    "description": "Fokus pada elektronika, sistem tenaga, dan otomasi industri.",
+    "full_profile": "Himpunan Mahasiswa Teknik Elektro adalah organisasi kemahasiswaan yang mewadahi mahasiswa jurusan Teknik Elektro. HMTL berfokus pada pengembangan keahlian di bidang elektronika, sistem tenaga listrik, teknik kendali dan otomasi, telekomunikasi, serta energi terbarukan untuk mencetak insinyur elektro yang siap menghadapi revolusi industri.",
+    "visi_misi": "Menjadi organisasi yang melahirkan insinyur elektro yang inovatif dan berdaya saing global. Misi HMTL adalah memfasilitasi pembelajaran praktis tentang rangkaian elektronika dan mikrokontroler, mengembangkan riset di bidang energi terbarukan dan smart grid, serta meningkatkan kesadaran akan pentingnya efisiensi energi dan teknologi ramah lingkungan.",
+    "program_kerja": "Workshop mikrokontroler Arduino dan ESP32, pelatihan desain rangkaian elektronika dengan PCB, seminar energi terbarukan tenaga surya dan angin, kuliah tamu bersama insinyur PLN dan perusahaan listrik, kompetisi robotika dan drone, pelatihan IoT untuk smart home dan otomasi industri, studi banding ke pembangkit listrik dan pabrik manufaktur."
+  }
+]
